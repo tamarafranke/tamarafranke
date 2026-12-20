@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Tamara's personal computer science stuff since 2026.1.4.
+Tamara's personal computer science stuff on GitHub since 2026.1.4.
 
 <!--
 **tamarafranke/tamarafranke** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
