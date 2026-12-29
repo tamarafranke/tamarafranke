@@ -1,4 +1,4 @@
-# FR Information Technology Independence and Integration
+## FR Information Technology Independence and Integration
 
 Tamara's personal computer science stuff on GitHub since 2026.1.4.
 
